@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shawn Lynzkie Andierzson - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Shawn Lynzkie Andierzson</span></h1>
+      <h3>Aspiring Web Developer</h3>
+      <p>I’m a beginner, but I enjoy creating projects, designs, and other things. I hope you won’t judge me.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Inquire me</a>
+        <a href="#projects" class="btn-secondary">View My Work</a>
+      </div>
+    </div>
+    <img src="me.jpg" alt="My Photo">
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Shawn Lynzkie Andierzson Loquinte, but you may call me Shawn. 
+      I was born on June 27, 2009, in Quezon City, and I currently reside in Phase 1L1 Sub-Urban, San Jose, Rodriguez, Rizal. 
+      In this field, I am still a beginner, yet I aspire that one day I will become an excellent programmer.
+    </p>
+  </section>
+  
+<section id="passion" style="padding: 50px 20px; text-align: center; color: white;">
+  <h2 style="color: #00bfff; margin-bottom: 20px;">My Passion & Motivation</h2>
+  <p style="max-width: 700px; margin: auto; font-size: 18px; line-height: 1.6;">
+      
+
+"As time goes by, I have developed a genuine passion for coding and programming. The reason I grew to love it is because I enjoy solving difficult problems, and since programming is a challenging field, it has become one of my passions in life."
+
+  </p>
+</section>
+
+
+<!-- Quote Section -->
+<section id="quote" style="padding: 60px 20px; text-align: center; background-color: #000000;">
+  <h2 style="color: #00bfff; margin-bottom: 20px;">Quote</h2>
+  <blockquote style="font-size: 22px; font-style: italic; color: #ffffff; max-width: 800px; margin: auto; line-height: 1.8;">
+    "If you can't take a risk, you can't create a future."
+  </blockquote>
+  <p style="margin-top: 20px; font-size: 18px; color: #ffffff; font-weight: bold;">
+    – Shawn 
+  </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills-slider">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript (Basic)</div>
+    <div class="skill">Responsive Design (Basic)</div>
+    <div class="skill">Git & GitHub (Basic)</div>
+  </div>
+</section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+      <h3>Advanced Calculator</h3>
+      <div id="calculator">
+        <input type="text" id="result" disabled>
+        <div class="buttons">
+          <button onclick="appendNumber('7')">7</button>
+          <button onclick="appendNumber('8')">8</button>
+          <button onclick="appendNumber('9')">9</button>
+          <button onclick="appendOperator('/')">÷</button>
+
+          <button onclick="appendNumber('4')">4</button>
+          <button onclick="appendNumber('5')">5</button>
+          <button onclick="appendNumber('6')">6</button>
+          <button onclick="appendOperator('*')">×</button>
+
+          <button onclick="appendNumber('1')">1</button>
+          <button onclick="appendNumber('2')">2</button>
+          <button onclick="appendNumber('3')">3</button>
+          <button onclick="appendOperator('-')">−</button>
+
+          <button onclick="appendNumber('0')">0</button>
+          <button onclick="appendDot()">.</button>
+          <button onclick="calculate()">=</button>
+          <button onclick="appendOperator('+')">+</button>
+
+          <button onclick="clearResult()" style="grid-column: span 2; background:#00c8ff; color:white;">Clear</button>
+          <button onclick="backspace()" style="background:#ff4d4d; color:white;">⌫</button>
+          <button onclick="toggleSign()">±</button>
+          <button onclick="square()">x²</button>
+          <button onclick="squareRoot()">√x</button>
+          <button onclick="percentage()">%</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/xvgwkyrz" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      
+    </form>
+  </section>
+  
+  <footer>
+    <p>&copy; 2025 Shawn Lynzkie Andierzson. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
